@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Obsession | HiMovie</title>
+
+<link rel="stylesheet" href="navbar.css">
+<link rel="stylesheet" href="movieDetail.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+<a href="index.html" class="logo">
+
+    <i class="fa-solid fa-clapperboard"></i>
+
+    <span>HiMovie</span>
+
+</a>
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="movies.html">Now Showing</a></li>
+
+<li><a href="upcomingMovies.html">Upcoming</a></li>
+
+<li class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input type="text" placeholder="Search movies...">
+
+</li>
+
+        <li>
+
+            <a href="login.html" class="login-btn">
+
+                <i class="fa-solid fa-user"></i>
+
+                Login
+
+            </a>
+
+        </li>
+
+
+</ul>
+
+</nav>
+
+<!-- ================= PAGE ================= -->
+
+<section class="movie-page">
+
+<!-- ===================================================
+                MOVIE CONTAINER
+=================================================== -->
+
+<div class="movie-container">
+
+<!-- LEFT -->
+
+<div class="poster">
+
+<img src="images/obsession.jpg" alt="Obsession">
+
+<span class="badge">
+
+NOW SHOWING
+
+</span>
+
+</div>
+
+<!-- RIGHT -->
+
+<div class="details">
+
+<h1>
+
+OBSESSION
+
+</h1>
+
+<div class="stats">
+
+<span>
+
+<i class="fa-solid fa-star"></i>
+
+8.7 / 10
+
+</span>
+
+<span>
+
+<i class="fa-regular fa-clock"></i>
+
+2h 18m
+
+</span>
+
+<span>
+
+<i class="fa-solid fa-film"></i>
+
+Thriller
+
+</span>
+
+<span>
+
+<i class="fa-solid fa-language"></i>
+
+English
+
+</span>
+
+</div>
+
+<p class="description">
+
+After breaking the mysterious One Wish Willow to win his crush's heart,
+a hopeless romantic finally gets exactly what he wished for.
+However, every wish comes with a terrifying consequence, leading him into
+a psychological nightmare where obsession slowly replaces reality.
+
+</p>
+
+<!-- ================= INFORMATION ================= -->
+
+<h2>
+
+Movie Information
+
+</h2>
+
+<div class="movie-info">
+
+<div class="info-row">
+
+<span class="title">
+
+Director
+
+</span>
+
+<span>
+
+Curry Barker
+
+</span>
+
+</div>
+
+<div class="info-row">
+
+<span class="title">
+
+Cast
+
+</span>
+
+<span>
+
+Michael Johnston, Inde Navarrette,
+Cooper Tomlinson
+
+</span>
+
+</div>
+
+<div class="info-row">
+
+<span class="title">
+
+Release Date
+
+</span>
+
+<span>
+
+15 May 2026
+
+</span>
+
+</div>
+
+<div class="info-row">
+
+<span class="title">
+
+Language
+
+</span>
+
+<span>
+
+English
+
+</span>
+
+</div>
+
+<div class="info-row">
+
+<span class="title">
+
+Genre
+
+</span>
+
+<span>
+
+Psychological Thriller • Mystery
+
+</span>
+
+</div>
+
+<div class="info-row">
+
+<span class="title">
+
+Duration
+
+</span>
+
+<span>
+
+2 Hours 18 Minutes
+
+</span>
+
+</div>
+
+</div>
+
+<div class="buttons">
+
+<a href="https://youtu.be/QparPBLUeEI?si=DkYiPlm6TKbSirXy"
+
+target="_blank"
+
+class="watch-btn">
+
+<i class="fa-solid fa-play"></i>
+
+Watch Trailer
+
+</a>
+
+<a href="#booking"
+
+class="book-btn">
+
+<i class="fa-solid fa-ticket"></i>
+
+Book Tickets
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ===================================================
+                BOOKING CONTAINER
+=================================================== -->
+
+<div class="booking-container"
+
+id="booking">
+
+<h2>
+
+Book Your Ticket
+
+</h2>
+
+<!-- DATE -->
+
+<div class="booking-box">
+
+<h3>
+
+Select Date
+
+</h3>
+
+<div class="option-group">
+
+<input type="radio"
+
+id="today"
+
+name="date">
+
+<label for="today">
+
+Today
+
+</label>
+
+<input type="radio"
+
+id="tomorrow"
+
+name="date">
+
+<label for="tomorrow">
+
+Tomorrow
+
+</label>
+
+<input type="radio"
+
+id="jun28"
+
+name="date">
+
+<label for="jun28">
+
+Jun 28
+
+</label>
+
+<input type="radio"
+
+id="jun29"
+
+name="date">
+
+<label for="jun29">
+
+Jun 29
+
+</label>
+
+</div>
+
+</div>
+
+<!-- TIME -->
+
+<div class="booking-box">
+
+<h3>
+
+Select Showtime
+
+</h3>
+
+<div class="option-group">
+
+<input type="radio"
+
+id="time1"
+
+name="time">
+
+<label for="time1">
+
+10:30 AM
+
+</label>
+
+<input type="radio"
+
+id="time2"
+
+name="time">
+
+<label for="time2">
+
+1:00 PM
+
+</label>
+
+<input type="radio"
+
+id="time3"
+
+name="time">
+
+<label for="time3">
+
+5:30 PM
+
+</label>
+
+</div>
+
+</div>
+
+<!-- CINEMA -->
+
+<div class="booking-box">
+
+<h3>
+
+Choose Cinema Hall
+
+</h3>
+
+<div class="option-group">
+
+<input type="radio"
+
+id="civil"
+
+name="cinema">
+
+<label for="civil">
+
+Civil Mall
+
+</label>
+
+<input type="radio"
+
+id="ranjana"
+
+name="cinema">
+
+<label for="ranjana">
+
+Ranjana Cineplex
+
+</label>
+
+<input type="radio"
+
+id="labim"
+
+name="cinema">
+
+<label for="labim">
+
+Labim Mall
+
+</label>
+
+</div>
+
+</div>
+
+<div class="select-seat">
+
+<a href="seat.html"
+
+class="seat-btn">
+
+Select Seats
+
+<i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+
+</html>
